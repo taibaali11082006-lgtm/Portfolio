@@ -7,12 +7,12 @@ export const profile = {
   intro: 'I create clean, responsive and easy-to-use websites that look good on every screen.',
   tagline: 'Building clean and responsive websites.',
   // put your picture in the "public" folder (for example public/profile.jpg) and change this name
-  photo: `${BASE}profile.svg`,
-  github: 'https://github.com/your-username',
-  linkedin: 'https://www.linkedin.com/in/your-username',
-  email: 'your.email@example.com',
-  phone: '+92 300 0000000',
-  location: 'Your City, Country',
+  photo: `${BASE}pic.jpeg`,
+  github: 'https://github.com/taibaali11082006-lgtm',
+  linkedin: 'https://www.linkedin.com/in/taiba-ali',
+  email: 'taiba.ali11082006@gmail.com',
+  phone: '+92 301 8781287',
+  location: 'Bahawalpur, Pakistan',
 };
 
 export const aboutTitle = 'Web Developer';
